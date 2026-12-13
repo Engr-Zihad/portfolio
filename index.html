@@ -1,234 +1,200 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mojahidul Islam | Portfolio</title>
-  <meta name="description" content="Portfolio of Mojahidul Islam (Engr-Zihad), CSE student at HSTU. I build AI-powered web apps and solve problems.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mojahidul Islam | AI Web Apps, Robotics, Problem Solving</title>
+<meta name="description" content="Portfolio of Mojahidul Islam (Engr-Zihad), CSE student at HSTU. I build AI-powered web apps, Bangla-first products and robotics projects.">
+<meta property="og:title" content="Mojahidul Islam | Portfolio">
+<meta property="og:description" content="AI-powered web apps, Bangla-first products, robotics and problem solving.">
+<meta property="og:image" content="assets/photo.jpg">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
+<canvas id="bg"></canvas>
+<div id="progress"></div>
 
 <header class="nav">
   <a href="#home" class="logo">Zihad<span>.</span></a>
-  <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
   <nav id="menu">
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#journey">Journey</a>
-    <a href="#contact">Contact</a>
-    <button id="themeBtn" aria-label="Change theme">&#9788;</button>
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+    <a href="#zetacore">ZetaCore</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+    <button id="themeBtn" aria-label="Theme">&#9788;</button>
   </nav>
 </header>
 
 <main>
-  <section id="home" class="hero">
-    <div class="hero-text">
-      <p class="hello">Hello, I'm</p>
-      <h1>Mojahidul Islam</h1>
-      <h2><span id="typing"></span><span class="cursor">|</span></h2>
-      <p class="lead">CSE student at HSTU, Dinajpur. I turn ideas into working products, usually solo and usually fast, and I build for Bangla speakers first.</p>
-      <div class="buttons">
-        <a href="#projects" class="btn primary">View Projects</a>
-        <a href="#contact" class="btn">Contact Me</a>
-      </div>
-      <div class="socials">
-        <a href="https://github.com/Engr-Zihad" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/md-mojahidul-islam-zihad/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:mojahidulislamzihad686@gmail.com">Email</a>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="hello">Hello, I'm</p>
+    <h1 class="grad">Mojahidul Islam</h1>
+    <h2><span id="typing"></span><span class="cursor">|</span></h2>
+    <p class="lead">CSE student at HSTU. I turn ideas into working products, usually solo and fast, and I build for Bangla speakers first.</p>
+    <div class="buttons">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="assets/Mojahidul_Islam_CV.pdf" class="btn" download>Download CV</a>
+      <a href="#contact" class="btn">Hire / Contact</a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/Engr-Zihad" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/md-mojahidul-islam-zihad/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:mojahidulislamzihad686@gmail.com">Email</a>
+    </div>
+  </div>
+  <div class="hero-photo"><img src="assets/photo.jpg" alt="Mojahidul Islam"></div>
+</section>
+
+<section class="stats-bar">
+  <div><strong data-count="22" id="repoCount">22</strong><span>GitHub Repos</span></div>
+  <div><strong data-count="50">50</strong><span>beecrowd Solved</span></div>
+  <div><strong data-count="6">6</strong><span>Featured Builds</span></div>
+  <div><strong data-count="1">1</strong><span>ZetaCore Release</span></div>
+</section>
+
+<section id="about" class="section">
+  <h2 class="title">About Me</h2>
+  <div class="about-grid">
+    <div>
+      <p>I am a first-year Computer Science and Engineering student at Hajee Mohammad Danesh Science and Technology University (HSTU). I build full-stack apps with React, TypeScript, Firebase and Supabase, and I enjoy electronics and robotics with Arduino.</p>
+      <p>Most of what I ship works in Bangla from day one, because people who are not comfortable in English deserve good software too. My motto: <strong>Build it. Break it. Fix it. Ship it.</strong></p>
+      <p>I am a peer lead at ZetaCore Robotics and a volunteer of the Bangladesh Red Crescent Society.</p>
+    </div>
+    <div class="card info">
+      <p><b>Location</b> Dinajpur, Bangladesh</p>
+      <p><b>University</b> HSTU, B.Sc. in CSE</p>
+      <p><b>Building</b> Full-stack AI web apps</p>
+      <p><b>Learning</b> C++ and algorithms</p>
+      <p><b>Open to</b> Open source, study partners</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section alt">
+  <h2 class="title">Skills</h2>
+  <div class="skill-grid">
+    <div class="card"><h3>Languages</h3><div class="chips"><span>C</span><span>C++</span><span>JavaScript</span><span>TypeScript</span><span>HTML</span><span>CSS</span><span>Python (Basic)</span></div></div>
+    <div class="card"><h3>Web and Backend</h3><div class="chips"><span>React</span><span>Vite</span><span>Firebase</span><span>Supabase</span><span>Vercel</span><span>Cloudflare Workers</span></div></div>
+    <div class="card"><h3>Tools and Testing</h3><div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Playwright</span><span>Vitest</span></div></div>
+    <div class="card"><h3>Robotics and AI</h3><div class="chips"><span>Arduino</span><span>Breadboard</span><span>Servo Motor</span><span>AI Prompting</span></div></div>
+    <div class="card"><h3>Problem Solving</h3><div class="chips"><span>beecrowd</span><span>Codeforces</span></div><p class="small"><a href="https://judge.beecrowd.com/profile/1262682" target="_blank" rel="noopener">My beecrowd profile</a></p></div>
+    <div class="card"><h3>Office</h3><div class="chips"><span>Word</span><span>PowerPoint</span><span>Excel</span><span>Photoshop</span><span>LaTeX</span></div></div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <h2 class="title">Projects</h2>
+  <div class="filters">
+    <button class="active" data-f="all">All</button><button data-f="ai">AI</button>
+    <button data-f="web">Web</button><button data-f="game">Game</button><button data-f="robotics">Robotics</button>
+  </div>
+  <div class="project-grid" id="projectGrid">
+    <article class="card project featured" data-cat="ai web">
+      <span class="tag">Featured</span>
+      <h3>Dr. Asha, AI Health Assistant</h3>
+      <p>A Bangla-language AI health assistant. People who are not comfortable in English get everyday health guidance in natural, conversational Bangla. My most complete build.</p>
+      <ul><li>Fully Bangla conversation</li><li>React + TypeScript, Supabase backend</li><li>Tested with Playwright and Vitest</li><li>Live on Vercel</li></ul>
+      <div class="chips"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Vite</span></div>
+      <div class="links"><a href="https://engr-zihad-aidr.vercel.app" target="_blank" rel="noopener">Live Demo</a><a href="https://github.com/Engr-Zihad/engr-zihad-aidr" target="_blank" rel="noopener">Code</a></div>
+    </article>
+    <article class="card project" data-cat="web">
+      <h3>First Infinity</h3>
+      <p>A Bangla-first social platform (Facebook x Telegram) with a custom admin panel for moderation.</p>
+      <div class="chips"><span>HTML</span><span>CSS</span><span>JS</span><span>Firebase</span></div>
+      <div class="links"><a href="https://github.com/Engr-Zihad/first-infinity" target="_blank" rel="noopener">Code</a></div>
+    </article>
+    <article class="card project" data-cat="ai web">
+      <h3>NeuralCore</h3>
+      <p>An AI study assistant for university coursework: quick explanations and exam prep.</p>
+      <div class="chips"><span>HTML</span><span>CSS</span><span>JS</span></div>
+      <div class="links"><a href="https://github.com/Engr-Zihad/Neueal-core" target="_blank" rel="noopener">Code</a></div>
+    </article>
+    <article class="card project" data-cat="web">
+      <h3>Free SMS</h3>
+      <p>A free web-based SMS sender that works across mobile operators, with no carrier lock-in.</p>
+      <div class="chips"><span>HTML</span><span>JS</span><span>CSS</span></div>
+      <div class="links"><a href="https://github.com/Engr-Zihad/free-sms" target="_blank" rel="noopener">Code</a></div>
+    </article>
+    <article class="card project" data-cat="ai robotics">
+      <h3>Humanoid AGI Doctor Robot</h3>
+      <p>A TypeScript project exploring a humanoid AI doctor concept, joining AI, health and robotics.</p>
+      <div class="chips"><span>TypeScript</span></div>
+      <div class="links"><a href="https://github.com/Engr-Zihad/Humanoid_AGI_Doctor_Robot_HADR" target="_blank" rel="noopener">Code</a></div>
+    </article>
+    <article class="card project" data-cat="game">
+      <h3>Car Game</h3>
+      <p>A browser driving game, built to learn canvas rendering and game-loop logic.</p>
+      <div class="chips"><span>JavaScript</span><span>Canvas</span></div>
+      <div class="links"><a href="https://github.com/Engr-Zihad/Car-game" target="_blank" rel="noopener">Code</a></div>
+    </article>
+  </div>
+  <h3 class="sub center">Latest on GitHub</h3>
+  <div class="repo-grid" id="repoGrid"><p class="muted center">Loading repositories...</p></div>
+</section>
+
+<section id="zetacore" class="section alt">
+  <h2 class="title">ZetaCore Robotics</h2>
+  <div class="zeta">
+    <div class="card">
+      <h3>About ZetaCore</h3>
+      <p>I am a peer lead in the ZetaCore Robotics group, where we learn together, share experience and solve robotics and electronics problems as a team.</p>
+    </div>
+    <div class="card release">
+      <span class="tag">New Release</span>
+      <h3>Automatic Gmail Password Changer</h3>
+      <p>The latest app released by ZetaCore: an application that changes Gmail account passwords automatically.</p>
+      <div class="chips"><span>Released</span><span>ZetaCore</span></div>
+      <div class="links"><a href="#contact">Ask for details</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="section">
+  <h2 class="title">Journey</h2>
+  <div class="two-col">
+    <div>
+      <h3 class="sub">Education</h3>
+      <div class="timeline">
+        <div class="item"><span class="date">2026 - Present</span><h4>B.Sc. in Computer Science and Engineering</h4><p>HSTU, Dinajpur. Level 1, Semester II.</p></div>
+        <div class="item"><span class="date">2024</span><h4>Higher Secondary Certificate</h4><p>Birampur Government College. GPA 5.00</p></div>
+        <div class="item"><span class="date">2022</span><h4>Secondary School Certificate</h4><p>Uttar Shibpur High School. GPA 4.89</p></div>
       </div>
     </div>
-    <div class="hero-photo">
-      <img src="assets/photo.jpg" alt="Mojahidul Islam">
-    </div>
-  </section>
-
-  <section id="about" class="section">
-    <h2 class="title">About Me</h2>
-    <div class="about-grid">
-      <div>
-        <p>I am a first-year Computer Science and Engineering student at Hajee Mohammad Danesh Science and Technology University (HSTU). I like programming, electronics and robotics, and I enjoy building real apps with React, TypeScript, Firebase and Supabase.</p>
-        <p>I care about people who are not comfortable in English, so most of what I build works in Bangla from day one. My motto is <strong>"Build it. Break it. Fix it. Ship it."</strong></p>
-        <p>I am also a peer lead at ZetaCore Robotics and a volunteer of the Bangladesh Red Crescent Society.</p>
-      </div>
-      <div class="card info">
-        <p><b>Location</b> Dinajpur, Bangladesh</p>
-        <p><b>University</b> HSTU, B.Sc. in CSE</p>
-        <p><b>Building</b> Full-stack web apps</p>
-        <p><b>Learning</b> C++ and algorithms</p>
-        <p><b>Open to</b> Open-source and study partners</p>
-        <div class="stats">
-          <div><strong id="repoCount">22</strong><span>Repositories</span></div>
-          <div><strong>50+</strong><span>beecrowd solved</span></div>
-        </div>
+    <div>
+      <h3 class="sub">Experience and Training</h3>
+      <div class="timeline">
+        <div class="item"><h4>Peer Lead, Robotics Group</h4><p>ZetaCore Robotics. Group learning, sharing experience, solving problems.</p></div>
+        <div class="item"><h4>Volunteer</h4><p>Bangladesh Red Crescent Society (BDRCS), HSTU.</p></div>
+        <div class="item"><h4>C Programming Course</h4><p>Developers' Wing, CSE Club, HSTU.</p></div>
+        <div class="item"><h4>Workshops and Seminars</h4><p>Research paper writing with LaTeX. LinkedIn networking seminar by LCB, BDRCS HSTU. Blood group testing training.</p></div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="skills" class="section alt">
-    <h2 class="title">Skills</h2>
-    <div class="skill-grid">
-      <div class="card">
-        <h3>Languages</h3>
-        <div class="chips"><span>C</span><span>C++</span><span>JavaScript</span><span>TypeScript</span><span>Python (Basic)</span><span>HTML</span><span>CSS</span></div>
-      </div>
-      <div class="card">
-        <h3>Web and Backend</h3>
-        <div class="chips"><span>React</span><span>Firebase</span><span>Supabase</span><span>Vercel</span><span>Cloudflare Workers</span></div>
-      </div>
-      <div class="card">
-        <h3>Tools</h3>
-        <div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Playwright</span><span>Vitest</span></div>
-      </div>
-      <div class="card">
-        <h3>Robotics and AI</h3>
-        <div class="chips"><span>Arduino</span><span>Breadboard</span><span>Servo Motor</span><span>AI Assistant Prompting</span></div>
-      </div>
-      <div class="card">
-        <h3>Office</h3>
-        <div class="chips"><span>MS Word</span><span>PowerPoint</span><span>Excel</span><span>Photoshop</span></div>
-      </div>
-      <div class="card">
-        <h3>Problem Solving</h3>
-        <div class="chips"><span>beecrowd</span><span>Codeforces</span></div>
-        <p class="small"><a href="https://judge.beecrowd.com/profile/1262682" target="_blank" rel="noopener">View my beecrowd profile</a></p>
-      </div>
+<section id="contact" class="section alt">
+  <h2 class="title">Contact</h2>
+  <div class="contact-grid">
+    <div class="card contact-links">
+      <a href="mailto:mojahidulislamzihad686@gmail.com">Email: mojahidulislamzihad686@gmail.com</a>
+      <a href="https://wa.me/8801724999047" target="_blank" rel="noopener">WhatsApp: 01724999047</a>
+      <a href="https://t.me/01724999047" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://www.linkedin.com/in/md-mojahidul-islam-zihad/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Engr-Zihad" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.facebook.com/Engr.Zihad.O" target="_blank" rel="noopener">Facebook</a>
     </div>
-  </section>
-
-  <section id="projects" class="section">
-    <h2 class="title">Projects</h2>
-    <div class="project-grid">
-      <article class="card project featured">
-        <span class="tag">Featured</span>
-        <h3>Dr. Asha, AI Health Assistant</h3>
-        <p>A Bangla-language AI health assistant. People who are not comfortable in English can get everyday health guidance in natural, conversational Bangla. My most complete build so far.</p>
-        <ul>
-          <li>Conversational guidance, fully in Bangla</li>
-          <li>React + TypeScript frontend, Supabase backend</li>
-          <li>Tested with Playwright and Vitest</li>
-          <li>Deployed live on Vercel</li>
-        </ul>
-        <div class="chips"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Vite</span></div>
-        <div class="links">
-          <a href="https://engr-zihad-aidr.vercel.app" target="_blank" rel="noopener">Live Demo</a>
-          <a href="https://github.com/Engr-Zihad/engr-zihad-aidr" target="_blank" rel="noopener">Code</a>
-        </div>
-      </article>
-
-      <article class="card project">
-        <h3>First Infinity</h3>
-        <p>A Bangla-first social platform (Facebook x Telegram) built from scratch, with a custom admin panel for content moderation.</p>
-        <div class="chips"><span>HTML</span><span>CSS</span><span>JS</span><span>Firebase</span></div>
-        <div class="links"><a href="https://github.com/Engr-Zihad/first-infinity" target="_blank" rel="noopener">Code</a></div>
-      </article>
-
-      <article class="card project">
-        <h3>NeuralCore</h3>
-        <p>An AI-powered study assistant for university coursework, with quick explanations and exam prep on demand.</p>
-        <div class="chips"><span>HTML</span><span>CSS</span><span>JS</span></div>
-        <div class="links"><a href="https://github.com/Engr-Zihad/Neueal-core" target="_blank" rel="noopener">Code</a></div>
-      </article>
-
-      <article class="card project">
-        <h3>Free SMS</h3>
-        <p>A free web-based SMS sender that works across mobile operators worldwide, with no carrier lock-in.</p>
-        <div class="chips"><span>HTML</span><span>JS</span><span>CSS</span></div>
-        <div class="links"><a href="https://github.com/Engr-Zihad/free-sms" target="_blank" rel="noopener">Code</a></div>
-      </article>
-
-      <article class="card project">
-        <h3>Humanoid AGI Doctor Robot (HADR)</h3>
-        <p>A TypeScript project exploring a humanoid AI doctor robot concept, connecting my interest in AI, health and robotics.</p>
-        <div class="chips"><span>TypeScript</span></div>
-        <div class="links"><a href="https://github.com/Engr-Zihad/Humanoid_AGI_Doctor_Robot_HADR" target="_blank" rel="noopener">Code</a></div>
-      </article>
-
-      <article class="card project">
-        <h3>Car Game</h3>
-        <p>A browser-based driving game. An early project for learning canvas rendering and game-loop logic.</p>
-        <div class="chips"><span>JavaScript</span><span>Canvas</span></div>
-        <div class="links"><a href="https://github.com/Engr-Zihad/Car-game" target="_blank" rel="noopener">Code</a></div>
-      </article>
-    </div>
-    <p class="center"><a class="btn" href="https://github.com/Engr-Zihad?tab=repositories" target="_blank" rel="noopener">See all repositories on GitHub</a></p>
-  </section>
-
-  <section id="journey" class="section alt">
-    <h2 class="title">Journey</h2>
-    <div class="two-col">
-      <div>
-        <h3 class="sub">Education</h3>
-        <div class="timeline">
-          <div class="item">
-            <span class="date">2026 - Present</span>
-            <h4>B.Sc. in Computer Science and Engineering</h4>
-            <p>Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur. Level 1, Semester II.</p>
-          </div>
-          <div class="item">
-            <span class="date">2024</span>
-            <h4>Higher Secondary Certificate (HSC)</h4>
-            <p>Birampur Government College. GPA 5.00</p>
-          </div>
-          <div class="item">
-            <span class="date">2022</span>
-            <h4>Secondary School Certificate (SSC)</h4>
-            <p>Uttar Shibpur High School. GPA 4.89</p>
-          </div>
-        </div>
-      </div>
-      <div>
-        <h3 class="sub">Experience and Activities</h3>
-        <div class="timeline">
-          <div class="item">
-            <h4>Peer Lead, Robotics Group</h4>
-            <p>ZetaCore Robotics. Lead group learning, share experience and help members solve problems in robotics and electronics.</p>
-          </div>
-          <div class="item">
-            <h4>Volunteer</h4>
-            <p>Bangladesh Red Crescent Society (BDRCS), HSTU.</p>
-          </div>
-          <div class="item">
-            <h4>C Programming Course</h4>
-            <p>Developers' Wing, CSE Club, HSTU. Variables, loops and if-else.</p>
-          </div>
-          <div class="item">
-            <h4>Workshops and Seminars</h4>
-            <p>Two-day hands-on workshop on research paper writing with LaTeX. LinkedIn seminar on networking and personal branding by LCB, BDRCS HSTU. Blood group testing training, BDRCS HSTU.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="section">
-    <h2 class="title">Contact</h2>
-    <p class="center">Want to work together, collaborate on open source, or practise problem solving? Send me a message.</p>
-    <div class="contact-grid">
-      <div class="card contact-links">
-        <a href="mailto:mojahidulislamzihad686@gmail.com">Email: mojahidulislamzihad686@gmail.com</a>
-        <a href="https://wa.me/8801724999047" target="_blank" rel="noopener">WhatsApp: 01724999047</a>
-        <a href="https://t.me/01724999047" target="_blank" rel="noopener">Telegram</a>
-        <a href="https://www.linkedin.com/in/md-mojahidul-islam-zihad/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/Engr-Zihad" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.facebook.com/Engr.Zihad.O" target="_blank" rel="noopener">Facebook</a>
-      </div>
-      <form class="card" id="contactForm">
-        <input type="text" id="name" placeholder="Your name" required>
-        <input type="email" id="email" placeholder="Your email" required>
-        <textarea id="message" rows="5" placeholder="Your message" required></textarea>
-        <button class="btn primary" type="submit">Send Message</button>
-      </form>
-    </div>
-  </section>
+    <form class="card" id="contactForm">
+      <input type="text" id="name" placeholder="Your name" required>
+      <input type="email" id="email" placeholder="Your email" required>
+      <textarea id="message" rows="5" placeholder="Your message" required></textarea>
+      <button class="btn primary" type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
 </main>
 
-<footer>
-  <p>&copy; <span id="year"></span> Mojahidul Islam. Build it. Break it. Fix it. Ship it.</p>
-</footer>
-
+<footer><p>&copy; <span id="year"></span> Mojahidul Islam. Build it. Break it. Fix it. Ship it.</p></footer>
 <button id="topBtn" aria-label="Back to top">&#8593;</button>
-<script src="script.js"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
